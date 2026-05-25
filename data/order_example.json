@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "part_code": "IV-UNI-18-BIJELA",
+      "width_mm": 600,
+      "height_mm": 720,
+      "qty": 4,
+      "edge_top": "ABS 1",
+      "edge_bottom": "none",
+      "edge_left": "ABS 1",
+      "edge_right": "ABS 1"
+    },
+    {
+      "part_code": "EL-MDF-18-BIJELA",
+      "width_mm": 560,
+      "height_mm": 720,
+      "qty": 2,
+      "edge_top": "PUR",
+      "edge_bottom": "PUR",
+      "edge_left": "PUR",
+      "edge_right": "PUR"
+    }
+  ]
+}
