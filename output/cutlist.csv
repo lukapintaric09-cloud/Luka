@@ -1,0 +1,3 @@
+supplier,code,name,material,thickness_mm,qty,width_mm,height_mm,net_area_m2,gross_area_m2_with_kerf,edge_length_mm,price_est_eur
+Iverpan,IV-UNI-18-BIJELA,Iveral bijeli univer,Iveral,18.0,4,600.0,720.0,1.728,1.7449,8160.0,37.52
+Elgrad,EL-MDF-18-BIJELA,MDF bijeli,MDF,18.0,2,560.0,720.0,0.8064,0.8146,5120.0,26.07

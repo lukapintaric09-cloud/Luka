@@ -1,0 +1,40 @@
+{
+  "parts": [
+    {
+      "code": "IV-UNI-18-BIJELA",
+      "name": "Iveral bijeli univer",
+      "supplier": "Iverpan",
+      "material": "Iveral",
+      "thickness_mm": 18,
+      "price_m2": 21.5,
+      "edge_options": ["ABS 0.5", "ABS 1", "ABS 2"]
+    },
+    {
+      "code": "IV-HR-18-HRAST",
+      "name": "Iveral hrast artisan",
+      "supplier": "Iverpan",
+      "material": "Iveral",
+      "thickness_mm": 18,
+      "price_m2": 28.9,
+      "edge_options": ["ABS 0.5", "ABS 1", "ABS 2"]
+    },
+    {
+      "code": "EL-MDF-18-BIJELA",
+      "name": "MDF bijeli",
+      "supplier": "Elgrad",
+      "material": "MDF",
+      "thickness_mm": 18,
+      "price_m2": 32.0,
+      "edge_options": ["ABS 1", "ABS 2", "PUR"]
+    },
+    {
+      "code": "EL-PLY-18-BREZA",
+      "name": "Šperploča breza",
+      "supplier": "Elgrad",
+      "material": "Šperploča",
+      "thickness_mm": 18,
+      "price_m2": 37.5,
+      "edge_options": ["none", "ABS 1"]
+    }
+  ]
+}
